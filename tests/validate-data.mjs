@@ -8,6 +8,11 @@ assert.equal(brandInfo.slogan, '汇聚智能，启发未来', 'Brand slogan must
 
 // 2. Verify Projects
 assert.equal(softwareProjects.length, 6, 'Must have 6 software projects');
+assert.deepEqual(
+  softwareProjects.map(p => p.id),
+  ['atb-cmder', 'atb-clone', 'atb-player', 'atb-office', 'atb-novel', 'atb-bard'],
+  'Software projects order must place ATBPlayer and ATBOffice in the middle row'
+);
 const cmder = softwareProjects.find(p => p.id === 'atb-cmder');
 assert.ok(cmder, 'ATBCmder missing');
 assert.equal(cmder.github, undefined, 'ATBCmder is private commercial, must not have github source link');
