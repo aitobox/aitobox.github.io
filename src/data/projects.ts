@@ -106,6 +106,31 @@ export const softwareProjects: SoftwareProjectItem[] = [
     badge: 'Open Source',
     category: 'projects',
   },
+  {
+    id: 'atb-office',
+    name: 'ATBOffice',
+    nameEn: 'ATBOffice',
+    description: '独立原生实现的 Office 2003 风格三件套办公软件，支持 Windows、Linux 与 macOS 多平台',
+    descriptionEn: 'An independent native Office 2003-style three-piece office suite for Windows, Linux, and macOS',
+    url: 'https://github.com/aitobox/ATBOffice',
+    github: 'https://github.com/aitobox/ATBOffice',
+    platform: 'Windows / Linux / macOS',
+    tags: ['Cross-platform', 'Office 2003', 'Native', 'Open Source'],
+    badge: 'Open Source',
+    category: 'projects',
+  },
+  {
+    id: 'atb-player',
+    name: 'ATBPlayer',
+    nameEn: 'ATBPlayer',
+    description: '运行于 macOS 与 iOS 的万能媒体播放器，支持 AI 自动语音识别、自动多语言翻译与 SWF Flash 播放',
+    descriptionEn: 'An all-in-one media player for macOS and iOS featuring AI speech recognition, automatic multi-language translation, and SWF Flash playback',
+    url: 'https://player.aitobox.com/',
+    platform: 'macOS / iOS',
+    tags: ['Media Player', 'AI Translation', 'SWF Flash', 'Commercial'],
+    badge: 'Commercial',
+    category: 'projects',
+  },
 ];
 
 export const publications: PublicationItem[] = [

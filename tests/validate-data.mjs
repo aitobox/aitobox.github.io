@@ -7,7 +7,7 @@ assert.ok(brandInfo.name.includes('AIToBox'), 'Brand name must include AIToBox')
 assert.equal(brandInfo.slogan, '汇聚智能，启发未来', 'Brand slogan must match requested text');
 
 // 2. Verify Projects
-assert.equal(softwareProjects.length, 4, 'Must have 4 software projects');
+assert.equal(softwareProjects.length, 6, 'Must have 6 software projects');
 const cmder = softwareProjects.find(p => p.id === 'atb-cmder');
 assert.ok(cmder, 'ATBCmder missing');
 assert.equal(cmder.github, undefined, 'ATBCmder is private commercial, must not have github source link');
@@ -21,6 +21,17 @@ assert.ok(novel && novel.github, 'ATBNovel must have github link');
 
 const bard = softwareProjects.find(p => p.id === 'atb-bard');
 assert.ok(bard && bard.github, 'ATBard must have github link');
+
+const office = softwareProjects.find(p => p.id === 'atb-office');
+assert.ok(office && office.github, 'ATBOffice must have github link');
+assert.equal(office.url, 'https://github.com/aitobox/ATBOffice', 'ATBOffice url must be https://github.com/aitobox/ATBOffice');
+assert.equal(office.badge, 'Open Source', 'ATBOffice must be Open Source');
+
+const player = softwareProjects.find(p => p.id === 'atb-player');
+assert.ok(player, 'ATBPlayer missing');
+assert.equal(player.url, 'https://player.aitobox.com/', 'ATBPlayer website must be https://player.aitobox.com/');
+assert.equal(player.github, undefined, 'ATBPlayer is commercial, must not have github source link');
+assert.equal(player.badge, 'Commercial', 'ATBPlayer must be Commercial');
 
 // 3. Verify Publications
 assert.equal(publications.length, 2, 'Must have 2 publications');
