@@ -100,7 +100,7 @@ export const softwareProjects: SoftwareProjectItem[] = [
     nameEn: 'ATBOffice',
     description: '独立原生实现的 Office 2003 风格三件套办公软件，支持 Windows、Linux 与 macOS 多平台',
     descriptionEn: 'An independent native Office 2003-style three-piece office suite for Windows, Linux, and macOS',
-    url: 'https://github.com/aitobox/ATBOffice',
+    url: 'https://office.aitobox.com',
     github: 'https://github.com/aitobox/ATBOffice',
     platform: 'Windows / Linux / macOS',
     tags: ['Cross-platform', 'Office 2003', 'Native', 'Open Source'],

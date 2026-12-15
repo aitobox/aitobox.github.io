@@ -29,7 +29,7 @@ assert.ok(bard && bard.github, 'ATBard must have github link');
 
 const office = softwareProjects.find(p => p.id === 'atb-office');
 assert.ok(office && office.github, 'ATBOffice must have github link');
-assert.equal(office.url, 'https://github.com/aitobox/ATBOffice', 'ATBOffice url must be https://github.com/aitobox/ATBOffice');
+assert.equal(office.url, 'https://office.aitobox.com', 'ATBOffice website must be https://office.aitobox.com');
 assert.equal(office.badge, 'Open Source', 'ATBOffice must be Open Source');
 
 const player = softwareProjects.find(p => p.id === 'atb-player');
