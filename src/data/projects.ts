@@ -64,9 +64,10 @@ export const softwareProjects: SoftwareProjectItem[] = [
     description: 'MacOS平台的双面板文件管理利器',
     descriptionEn: 'A powerful dual-pane file management tool for macOS',
     url: 'https://cmder.aitobox.com/',
+    github: 'https://github.com/aitobox/ATBCmder',
     platform: 'macOS',
-    tags: ['macOS', 'File Manager', 'Dual-pane', 'Commercial'],
-    badge: 'Commercial',
+    tags: ['macOS', 'File Manager', 'Dual-pane', 'Open Source'],
+    badge: 'Open Source',
     category: 'projects',
   },
   {

@@ -14,8 +14,10 @@ assert.deepEqual(
   'Software projects order must place ATBPlayer and ATBOffice in the middle row'
 );
 const cmder = softwareProjects.find(p => p.id === 'atb-cmder');
-assert.ok(cmder, 'ATBCmder missing');
-assert.equal(cmder.github, undefined, 'ATBCmder is private commercial, must not have github source link');
+assert.ok(cmder && cmder.github, 'ATBCmder must have github link');
+assert.equal(cmder.url, 'https://cmder.aitobox.com/', 'ATBCmder website must be https://cmder.aitobox.com/');
+assert.equal(cmder.github, 'https://github.com/aitobox/ATBCmder', 'ATBCmder github link must be https://github.com/aitobox/ATBCmder');
+assert.equal(cmder.badge, 'Open Source', 'ATBCmder must be Open Source');
 
 const clone = softwareProjects.find(p => p.id === 'atb-clone');
 assert.ok(clone && clone.github, 'ATBClone must have github link');
