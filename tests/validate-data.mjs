@@ -18,6 +18,7 @@ assert.ok(cmder && cmder.github, 'ATBCmder must have github link');
 assert.equal(cmder.url, 'https://cmder.aitobox.com/', 'ATBCmder website must be https://cmder.aitobox.com/');
 assert.equal(cmder.github, 'https://github.com/aitobox/ATBCmder', 'ATBCmder github link must be https://github.com/aitobox/ATBCmder');
 assert.equal(cmder.badge, 'Open Source', 'ATBCmder must be Open Source');
+assert.equal(cmder.platform, 'macOS / Linux', 'ATBCmder platform must be macOS / Linux');
 
 const clone = softwareProjects.find(p => p.id === 'atb-clone');
 assert.ok(clone && clone.github, 'ATBClone must have github link');
